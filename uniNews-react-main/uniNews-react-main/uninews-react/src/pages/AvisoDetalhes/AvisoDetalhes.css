@@ -1,0 +1,245 @@
+
+.detalhes-page {
+
+  background-color: #f8fafc;
+
+  min-height: 100vh;
+
+  padding: 60px 20px;
+
+}
+
+
+
+.detalhes-container {
+
+  max-width: 900px;
+
+  margin: 0 auto;
+
+}
+
+
+
+.btn-voltar {
+
+  background: none;
+
+  border: none;
+
+  color: #64748b;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  font-weight: 600;
+
+  margin-bottom: 25px;
+
+  cursor: pointer;
+
+  transition: color 0.2s;
+
+}
+
+
+
+.btn-voltar:hover { color: #002d5f; }
+
+
+
+.detalhes-card {
+
+  background: white;
+
+  border-radius: 24px;
+
+  padding: 50px;
+
+  box-shadow: 0 20px 40px rgba(0, 45, 95, 0.06);
+
+}
+
+
+
+.detalhes-badges {
+
+  display: flex;
+
+  gap: 12px;
+
+  margin-bottom: 20px;
+
+}
+
+
+
+.badge-area {
+
+  background: #002d5f;
+
+  color: white;
+
+  padding: 6px 14px;
+
+  border-radius: 8px;
+
+  font-size: 0.8rem;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+}
+
+
+
+.badge-cat {
+
+  background: #f1f5f9;
+
+  color: #64748b;
+
+  padding: 6px 14px;
+
+  border-radius: 8px;
+
+  font-size: 0.8rem;
+
+  font-weight: 700;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+}
+
+
+
+.detalhes-titulo {
+
+  color: #002d5f;
+
+  font-size: 2.4rem;
+
+  font-weight: 800;
+
+  margin-bottom: 15px;
+
+  line-height: 1.2;
+
+}
+
+
+
+.detalhes-meta {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: #94a3b8;
+
+  font-size: 0.95rem;
+
+  border-bottom: 1px solid #f1f5f9;
+
+  padding-bottom: 30px;
+
+  margin-bottom: 35px;
+
+}
+
+
+
+.corpo-titulo {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: #002d5f;
+
+  margin-bottom: 15px;
+
+}
+
+
+
+.corpo-titulo h2 { font-size: 1.2rem; font-weight: 700; }
+
+
+
+.descricao-texto {
+
+  color: #334155;
+
+  line-height: 1.8;
+
+  font-size: 1.1rem;
+
+  white-space: pre-wrap;
+
+}
+
+
+
+.detalhes-footer {
+
+  margin-top: 50px;
+
+  padding-top: 35px;
+
+  border-top: 1px dotted #e2e8f0;
+
+}
+
+
+
+.btn-link-externo {
+
+  background: #99e63e;
+
+  color: #002d5f;
+
+  text-decoration: none;
+
+  padding: 16px 32px;
+
+  border-radius: 14px;
+
+  font-weight: 800;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  transition: all 0.3s;
+
+}
+
+
+
+.btn-link-externo:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 20px rgba(153, 230, 62, 0.4);
+
+}
+
+
+
+.no-link-msg { color: #94a3b8; font-style: italic; font-size: 0.9rem; }
+

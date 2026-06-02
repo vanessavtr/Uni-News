@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniNews - Criar Aviso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+             <img style="height: 100px;" src="pictures/Identidade UniNews (3).png" alt="Logo UniNews">
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="avisos.html">Ver Avisos</a>
+            <div class="user-avatar">V</div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="cadastro-container">
+            <h1 class="section-title">Criar Novo Aviso</h1>
+            
+            <form class="form-evento">
+                <div class="form-layout">
+                    
+                    <div class="upload-section">
+                        <label for="aviso-img" class="upload-label">
+                            <div class="placeholder-upload">
+                                <span>Adicionar imagem ou ícone ao aviso<br>(Opcional)</span>
+                            </div>
+                        </label>
+                        <input type="file" id="aviso-img" hidden>
+                        
+                        <div class="input-group" style="margin-top: 20px;">
+                            <label>Prioridade do Aviso</label>
+                            <div class="prioridade-selector">
+                                <label class="radio-tab">
+                                    <input type="radio" name="prioridade" value="normal" checked>
+                                    <span>Normal</span>
+                                </label>
+                                <label class="radio-tab">
+                                    <input type="radio" name="prioridade" value="urgente">
+                                    <span>Urgente (Destaque)</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="campos-section">
+                        <div class="input-group">
+                            <label>Título do Aviso</label>
+                            <input type="text" placeholder="Ex: Inscrições para a liga acadêmica">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Conteúdo do Comunicado</label>
+                            <textarea rows="8" placeholder="Escreva aqui o texto que aparecerá para os alunos..."></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Categoria</label>
+                                <select>
+                                    <option value="academico">Acadêmico</option>
+                                    <option value="internacional">Internacional</option>
+                                    <option value="financeiro">Financeiro/Adm</option>
+                                    <option value="geral">Geral</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Expira em:</label>
+                                <input type="date">
+                            </div>
+                        </div>
+
+                        <div class="botao-container-cadastro">
+                            <button type="submit" class="btn-cadastrar" style="background-color: #002d5f;">Publicar Aviso</button>
+                        </div>
+                    </div>
+
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>

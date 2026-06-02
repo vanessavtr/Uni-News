@@ -1,0 +1,122 @@
+.cadastro-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f4f7f6;
+    padding: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.cadastro-box {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    max-width: 500px;
+    width: 100%;
+}
+
+.titulo-cadastro {
+    color: #002d5f;
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 800;
+}
+
+.subtitulo-interesses {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+.grade-interesses {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.btn-interesse {
+    position: relative;
+    padding: 15px;
+    border: 2px solid #f1f5f9;
+    background: #f8fafc;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 700;
+    color: #475569;
+    transition: all 0.2s ease;
+    font-size: 0.85rem;
+}
+
+.btn-interesse:hover {
+    border-color: #cbd5e1;
+}
+
+.btn-interesse.selecionado {
+    background: #99e63e;
+    border-color: #99e63e;
+    color: #002d5f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(153, 230, 62, 0.3);
+}
+
+.check-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #002d5f;
+    color: white;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.acoes-cadastro {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-voltar {
+    flex: 1;
+    background: #f1f5f9;
+    color: #64748b;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-finalizar {
+    flex: 2;
+    background: #002d5f;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-finalizar.desativado {
+    background: #cbd5e1;
+    cursor: not-allowed;
+    color: #94a3b8;
+}
+
+.animar-entrada {
+    animation: entrar 0.4s ease-out;
+}
+
+@keyframes entrar {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,225 @@
+.container-avisos {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.header-noticias {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.section-title {
+  color: #002d5f;
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+  font-weight: 800;
+}
+
+.subtitle-filtro {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* --- CSS DO FILTRO (ESTILO IMAGEM) --- */
+.filtro-wrapper {
+  position: relative;
+  z-index: 100;
+}
+
+.custom-select-container {
+  min-width: 200px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.custom-select-container.active {
+  border-color: #99e63e; /* Cor verde da borda da sua imagem */
+}
+
+.select-trigger {
+  width: 100%;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #002d5f;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.selected-value {
+  flex: 1;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.select-dropdown {
+  position: absolute;
+  top: calc(100% + 5px);
+  right: 0;
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.select-option {
+  padding: 12px 16px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #475569;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.select-option:hover {
+  background: #f1f5f9;
+  color: #002d5f;
+}
+
+.select-option.special {
+  background: #64748b;
+  color: white;
+}
+
+.divider-label {
+  padding: 12px 16px 5px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+/* --- LISTA E CARDS --- */
+.avisos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.aviso-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-left: 6px solid #002d5f;
+  transition: transform 0.2s ease;
+}
+
+.aviso-card:hover {
+  transform: translateX(5px);
+}
+
+.aviso-tag {
+  background: #f0f2f5;
+  color: #64748b;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.aviso-vazio {
+  text-align: center;
+  padding: 40px;
+  color: #94a3b8;
+  background: #fff;
+  border-radius: 15px;
+}
+
+/* Seta do Dropdown */
+.arrow {
+  border: solid #64748b;
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  padding: 3px;
+  transition: 0.3s;
+}
+.arrow.down { transform: rotate(45deg); }
+.arrow.up { transform: rotate(-135deg); }
+
+/* ... manter o CSS anterior e substituir/adicionar estes abaixo ... */
+
+.section-title {
+  color: #002d5f;
+  font-size: 1.85rem;
+  font-weight: 800;
+  margin-bottom: 5px;
+  transition: all 0.3s ease; /* Transição suave na troca de texto */
+}
+
+/* Estilização Premium do Botão Ler Mais */
+.btn-ler-mais-styled {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #002d5f;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 10px 20px;
+  border-radius: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 6px rgba(0, 45, 95, 0.1);
+}
+
+.btn-ler-mais-styled:hover {
+  background-color: #99e63e; /* Verde UniNews no Hover */
+  color: #002d5f;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(153, 230, 62, 0.3);
+}
+
+.btn-ler-mais-styled svg {
+  transition: transform 0.3s ease;
+}
+
+.btn-ler-mais-styled:hover svg {
+  transform: translateX(4px); /* Seta se move levemente */
+}
+
+/* Ajuste no card para alinhar o botão */
+.aviso-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 24px 35px; /* Mais respiro */
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 45, 95, 0.04);
+  border-left: 8px solid #002d5f;
+  margin-bottom: 8px;
+}
+
+/* Cor da borda para avisos recomendados (Para Você) */
+.aviso-card.recomendado {
+  border-left-color: #f1c40f;
+}
+
+/* Responsividade do Botão */
+@media (max-width: 600px) {
+  .btn-ler-mais-styled {
+    width: 100%;
+    justify-content: center;
+    margin-top: 10px;
+  }
+}

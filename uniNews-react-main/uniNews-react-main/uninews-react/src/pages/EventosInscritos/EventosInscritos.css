@@ -1,0 +1,191 @@
+.container-inscritos {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.inscritos-header {
+    margin-bottom: 30px;
+}
+
+.inscritos-header h1 {
+    color: #002d5f;
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.inscritos-header p {
+    color: #64748b;
+}
+
+.lista-inscritos {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.card-inscrito {
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border: 1px solid #f1f5f9;
+    transition: transform 0.2s;
+}
+
+.card-inscrito:hover {
+    transform: translateY(-2px);
+}
+
+.card-tag {
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    background: #99e63e;
+    color: #002d5f;
+    padding: 4px 12px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.card-info h3 {
+    color: #1e293b;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.card-metas {
+    display: flex;
+    gap: 20px;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.card-metas span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Grupo de Ações à Direita */
+.card-acoes-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-end;
+    min-width: 200px;
+}
+
+.btn-acao-confirmar {
+    background-color: #2b8a3e;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    width: 100%;
+}
+
+.btn-acao-confirmar:hover {
+    background-color: #237032;
+    box-shadow: 0 4px 10px rgba(43, 138, 62, 0.2);
+}
+
+.badge-confirmado {
+    background-color: #f0fff4;
+    color: #2b8a3e;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    justify-content: center;
+    border: 1px solid #c6f6d5;
+}
+
+.btn-acao-cancelar {
+    background: white;
+    border: 1px solid #e2e8f0;
+    color: #e53e3e;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    width: 100%;
+}
+
+.btn-acao-cancelar:hover {
+    background-color: #fff5f5;
+    border-color: #feb2b2;
+}
+
+.link-detalhes {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 500;
+}
+
+.link-detalhes:hover {
+    color: #002d5f;
+    text-decoration: underline;
+}
+
+/* Estado Vazio */
+.vazio-container {
+    text-align: center;
+    padding: 80px 20px;
+    background: #f8fafc;
+    border-radius: 24px;
+    border: 2px dashed #e2e8f0;
+}
+
+.btn-explorar {
+    display: inline-block;
+    margin-top: 24px;
+    background: #002d5f;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .card-inscrito {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+    
+    .card-acoes-grupo {
+        width: 100%;
+        align-items: stretch;
+    }
+    
+    .card-metas {
+        flex-direction: column;
+        gap: 8px;
+    }
+}

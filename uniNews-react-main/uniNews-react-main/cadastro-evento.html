@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniNews - Cadastrar Evento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header (Padrão UniNews) -->
+    <header class="navbar">
+        <div class="logo">
+            <img style="height: 100px;" src="pictures/Identidade UniNews (3).png" alt="Logo UniNews">
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#">Eventos</a>
+            <a href="#">Avisos</a>
+            <div class="user-avatar">V</div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="cadastro-container">
+            <h1 class="section-title">Cadastrar Novo Evento</h1>
+            
+            <form class="form-evento">
+                <div class="form-layout">
+                    <!-- Lado Esquerdo: Imagem e Upload -->
+                    <div class="upload-section">
+                        <label for="imagem-upload" class="upload-label">
+                            <div class="placeholder-upload">
+                                <span>Clique para adicionar foto do evento</span>
+                            </div>
+                        </label>
+                        <input type="file" id="imagem-upload" hidden>
+                    </div>
+
+                    <!-- Lado Direito: Campos de Texto -->
+                    <div class="campos-section">
+                        <div class="input-group">
+                            <label>Título do Evento</label>
+                            <input type="text" placeholder="Ex: Workshop de Tecnologia">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Descrição Curta</label>
+                            <textarea rows="4" placeholder="Descreva o evento aqui..."></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Categoria (Tags)</label>
+                                <select>
+                                    <option value="saude">Saúde</option>
+                                    <option value="ti">TI</option>
+                                    <option value="todos">Todos</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Data</label>
+                                <input type="date">
+                            </div>
+                        </div>
+
+                        <div class="botao-container-cadastro">
+                            <button type="submit" class="btn-cadastrar">Publicar Evento</button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>

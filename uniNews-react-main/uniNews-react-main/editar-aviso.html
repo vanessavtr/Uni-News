@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniNews - Editar Aviso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+             <img style="height: 100px;" src="pictures/Identidade UniNews (3).png" alt="Logo UniNews">
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="avisos.html">Voltar aos Avisos</a>
+            <div class="user-avatar">V</div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="cadastro-container">
+            <div class="header-edicao">
+                <h1 class="section-title">Editar Aviso</h1>
+                <button type="button" class="btn-excluir">Remover Aviso</button>
+            </div>
+            
+            <form class="form-evento">
+                <div class="form-layout">
+                    
+                    <div class="upload-section">
+                        <label class="input-label">Imagem do Comunicado</label>
+                        <div class="placeholder-upload preview-ativo">
+                            <img src="https://via.placeholder.com/400x300?text=Logo+ProMAI" alt="Preview Aviso">
+                            <div class="overlay-edit">Clique para alterar a imagem</div>
+                        </div>
+                        
+                        <div class="input-group" style="margin-top: 25px;">
+                            <label>Status de Destaque</label>
+                            <div class="prioridade-selector">
+                                <label class="radio-tab">
+                                    <input type="radio" name="prioridade" value="normal">
+                                    <span>Normal</span>
+                                </label>
+                                <label class="radio-tab">
+                                    <input type="radio" name="prioridade" value="urgente" checked>
+                                    <span>Urgente (Verde)</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="campos-section">
+                        <div class="input-group">
+                            <label>Título do Aviso</label>
+                            <input type="text" value="ProMAI (Programa de Mobilidade Acadêmica Internacional)">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Texto do Aviso</label>
+                            <textarea rows="8">Oportunidade de intercâmbio para alunos de graduação. Confira os países parceiros e os pré-requisitos para a bolsa de estudos internacional 2024.2.</textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Categoria</label>
+                                <select>
+                                    <option value="academico">Acadêmico</option>
+                                    <option value="internacional" selected>Internacional</option>
+                                    <option value="geral">Geral</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Data de Expiração</label>
+                                <input type="date" value="2026-12-31">
+                            </div>
+                        </div>
+
+                        <div class="botao-container-edicao">
+                            <button type="button" class="btn-cancelar" onclick="history.back()">Descartar</button>
+                            <button type="submit" class="btn-salvar">Atualizar Aviso</button>
+                        </div>
+                    </div>
+
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>

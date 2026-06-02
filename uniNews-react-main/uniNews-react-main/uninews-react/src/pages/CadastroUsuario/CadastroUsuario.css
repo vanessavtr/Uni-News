@@ -1,0 +1,315 @@
+.cadastro-container {
+  min-height: 100vh;
+  background: #f4f7f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.cadastro-box {
+  background: #fff;
+  width: 100%;
+  max-width: 550px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0, 45, 95, 0.12);
+}
+
+.titulo-cadastro {
+  color: #002d5f;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.seletor-tipo {
+  display: flex;
+  background: #e9ecef;
+  padding: 5px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+
+.btn-tipo {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #555;
+  background: none;
+  transition: 0.3s;
+}
+
+.btn-tipo.ativo {
+  background: #fff;
+  color: #002d5f;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.form-dinamico {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.linha-dupla {
+  display: flex;
+  gap: 15px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #002d5f;
+}
+
+.campo input, .campo select {
+  padding: 12px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.btn-finalizar {
+  background: #99e63e;
+  color: #002d5f;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.btn-finalizar:hover {
+  background: #82c435;
+  transform: translateY(-2px);
+}
+
+.animar-entrada {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 500px) {
+  .linha-dupla { flex-direction: column; }
+}
+/* Estilos do Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 45, 95, 0.6); /* Azul institucional transparente */
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 35px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.modal-content h3 {
+  color: #002d5f;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.modal-content p {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+}
+
+.grade-interesses {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.btn-interesse {
+  padding: 10px;
+  border: 2px solid #e9ecef;
+  background: #fff;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #555;
+  transition: 0.3s;
+}
+
+.btn-interesse:hover {
+  border-color: #99e63e;
+}
+
+.btn-interesse.selecionado {
+  background: #99e63e;
+  border-color: #99e63e;
+  color: #002d5f;
+}
+
+.modal-botoes {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-cancelar {
+  flex: 1;
+  background: #e9ecef;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  color: #666;
+  cursor: pointer;
+}
+
+.btn-confirmar {
+  flex: 2;
+  background: #002d5f;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-confirmar:hover {
+  background: #001a38;
+}
+
+.animar-modal {
+  animation: modalSlideUp 0.4s ease-out;
+}
+
+@keyframes modalSlideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* ... manter estilos de container e box do seu CSS anterior ... */
+
+.header-interesses {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header-interesses p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.grade-interesses {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.btn-interesse {
+  padding: 15px;
+  border: 2px solid #e9ecef;
+  background: #f8f9fa;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #555;
+  transition: 0.3s;
+}
+
+.btn-interesse.selecionado {
+  background: #99e63e;
+  border-color: #99e63e;
+  color: #002d5f;
+}
+
+.acoes-cadastro {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-voltar {
+  flex: 1;
+  background: #e9ecef;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #666;
+  cursor: pointer;
+}
+
+.btn-proximo, .btn-finalizar {
+  flex: 2;
+  background: #99e63e;
+  color: #002d5f;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-finalizar.desativado {
+  background: #ccc;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.btn-proximo:hover, .btn-finalizar:not(.desativado):hover {
+  background: #82c435;
+  transform: translateY(-2px);
+}
+
+/* Removidos estilos de overlay de modal para transformar em tela comum */
+
+/* Garante que o select herde o estilo arredondado dos inputs */
+.campo select {
+    appearance: none; /* Remove a seta padrão do navegador para customizar */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23002d5f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+    padding-right: 40px;
+    cursor: pointer;
+}
+
+/* Estilo para quando o curso estiver desabilitado (caso a lista esteja vazia) */
+.campo select option:disabled {
+    color: #94a3b8;
+    font-style: italic;
+}
+
+/* Mantém a animação suave que você já tem */
+.animar-entrada {
+    animation: fadeIn 0.4s ease-in-out;
+}

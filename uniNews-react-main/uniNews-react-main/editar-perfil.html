@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniNews - Editar Perfil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <div class="cadastro-box editar-perfil-box">
+            <h1 class="section-title">Minhas Informações</h1>
+            
+            <form class="form-cadastro">
+                <div class="avatar-edit-section">
+                    <div class="current-avatar">V</div>
+                    <input type="file" id="foto-user" hidden>
+                </div>
+
+                <div class="input-group-cadastro">
+                    <label>Nome Completo</label>
+                    <input type="text" class="input-round" value="Victor Hugo">
+                </div>
+
+                <div class="input-group-cadastro">
+                    <label>E-mail Institucional</label>
+                    <input type="email" class="input-round" value="victor@unit.br" disabled>
+                    
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group-cadastro">
+                        <label>Nova Senha</label>
+                        <input type="password" class="input-round" placeholder="Deixe em branco para manter">
+                    </div>
+                    <div class="input-group-cadastro">
+                        <label>Confirmar Nova Senha</label>
+                        <input type="password" class="input-round" placeholder="Repita a nova senha">
+                    </div>
+                </div>
+
+                <div class="botao-container-edicao">
+                    <button type="button" class="btn-cancelar" onclick="history.back()">Cancelar</button>
+                    <button type="submit" class="btn-finalizar">Salvar Alterações</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>

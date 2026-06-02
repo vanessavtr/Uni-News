@@ -1,0 +1,9 @@
+.aluno-profile-header { margin-bottom: 30px; }
+.hours-dashboard { background: var(--branco); padding: 25px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.02); margin-bottom: 40px; max-width: 300px; }
+.hours-card { display: flex; align-items: center; gap: 15px; }
+.my-events-list { display: flex; flex-direction: column; gap: 15px; }
+.my-event-item { display: flex; align-items: center; background: var(--branco); padding: 20px; border-radius: 10px; gap: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.01); }
+.me-info { flex: 1; }
+.me-info h4 { color: #222; }
+.me-info p { color: #777; font-size: 0.85rem; }
+.status-badge { background: #e8f5e9; color: #1b5e20; padding: 5px 12px; border-radius: 15px; font-weight: bold; font-size: 0.8rem; }

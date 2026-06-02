@@ -1,0 +1,218 @@
+.home-container {
+    width: 100%;
+    background-color: #f9f9f9;
+}
+
+/* CARROSSEL */
+.carousel-wrapper {
+    width: 100%;
+    background-color: #002d5f;
+    position: relative;
+}
+
+.carousel-main {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide-unit {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.6s ease-in-out;
+    cursor: pointer;
+}
+
+.slide-unit.active {
+    opacity: 1;
+    z-index: 1;
+}
+
+.slide-unit img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-color: #002d5f;
+}
+
+.arrow-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.3);
+    color: white;
+    border: none;
+    font-size: 2rem;
+    padding: 10px 20px;
+    cursor: pointer;
+    z-index: 5;
+    transition: 0.3s;
+}
+.arrow-btn:hover { background: #002d5f; }
+.next { right: 0; }
+.prev { left: 0; }
+
+/* LAYOUT GERAL */
+.main-layout {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.blue-title {
+    color: #002d5f;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+/* ==========================================
+   ESTILO EVENTOS (PADRÃO TODOSEVENTOS)
+   ========================================== */
+.events-grid-dynamic {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.card-evento-home {
+    background-color: #002d5f;
+    border-radius: 15px;
+    padding: 24px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+}
+
+.card-evento-home:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 45, 95, 0.2);
+    border-color: #99e63e;
+}
+
+.card-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.minister-name {
+    color: #99e63e;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: block;
+    margin-top: 8px;
+}
+
+.event-loc {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.tag.dynamic-tag {
+    background-color: #99e63e;
+    color: #002d5f;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 6px 14px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+/* ==========================================
+   ESTILO NOTÍCIAS (PADRÃO AVISOS)
+   ========================================== */
+.avisos-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.aviso-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 24px 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 45, 95, 0.04);
+    border-left: 8px solid #002d5f;
+    transition: all 0.3s ease;
+}
+
+.aviso-card:hover {
+    transform: translateX(8px);
+    box-shadow: 0 10px 25px rgba(0, 45, 95, 0.08);
+}
+
+.aviso-left-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.aviso-tag {
+    align-self: flex-start;
+    background: #f0f2f5;
+    color: #64748b;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.aviso-titulo-texto {
+    color: #002d5f;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.aviso-meta {
+    color: #94a3b8;
+    font-size: 0.85rem;
+}
+
+.btn-ler-mais-styled {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #002d5f;
+    color: white;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn-ler-mais-styled:hover {
+    background-color: #99e63e;
+    color: #002d5f;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .aviso-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .btn-ler-mais-styled { width: 100%; justify-content: center; }
+}

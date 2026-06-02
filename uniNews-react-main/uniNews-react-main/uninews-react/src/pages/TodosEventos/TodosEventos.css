@@ -1,0 +1,216 @@
+/* ==========================================
+   LAYOUT PRINCIPAL
+   ========================================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header-lista {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.section-title {
+    color: #002d5f;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+/* ==========================================
+   NOVO FILTRO (SELECT CUSTOMIZADO)
+   ========================================== */
+.filtro-container {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 5px 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.filtro-container:hover {
+    border-color: #99e63e; /* Cor destaque UniNews */
+    box-shadow: 0 4px 12px rgba(153, 230, 62, 0.2);
+}
+
+.filter-icon {
+    color: #64748b;
+    margin-right: 10px;
+}
+
+.select-filtro {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-weight: 600;
+    color: #002d5f;
+    padding: 8px 0;
+    cursor: pointer;
+    font-size: 0.9rem;
+    min-width: 180px;
+}
+
+/* ==========================================
+   GRID DE EVENTOS
+   ========================================== */
+.events-grid.full-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+    padding: 20px 0;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+}
+
+/* ==========================================
+   ESTILIZAÇÃO DOS CARDS (AZUL INSTITUCIONAL)
+   ========================================== */
+.card {
+    background-color: #002d5f;
+    border-radius: 15px;
+    padding: 24px;
+    width: 100%;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 45, 95, 0.2);
+    border-color: #99e63e;
+}
+
+.card-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.minister-name {
+    color: #99e63e; /* Verde limão para destaque */
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: block;
+    margin-top: 8px;
+}
+
+.event-loc {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+/* ==========================================
+   TAGS DINÂMICAS (VERDE UNINEWS)
+   ========================================== */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag.dynamic-tag {
+    background-color: #99e63e;
+    color: #002d5f;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 6px 14px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   ESTADOS VAZIOS E RESPONSIVIDADE
+   ========================================== */
+.sem-eventos {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 80px 20px;
+    background: #f8fafc;
+    border-radius: 16px;
+    border: 2px dashed #e2e8f0;
+    color: #64748b;
+}
+
+.link-criar {
+    display: inline-block;
+    margin-top: 15px;
+    color: #002d5f;
+    font-weight: bold;
+    text-decoration: none;
+    background: #99e63e;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+@media (max-width: 650px) {
+    .header-lista {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .filtro-container {
+        width: 100%;
+    }
+    
+    .select-filtro {
+        width: 100%;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+}
+.sub-filtro-aviso {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-top: -5px;
+}
+
+.btn-limpar-filtro {
+    background: #002d5f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn-limpar-filtro:hover {
+    background: #99e63e;
+    color: #002d5f;
+}
+
+/* Estilização para o grupo de opções no select */
+optgroup {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    background: #fff;
+}
+
+option {
+    color: #002d5f;
+    font-weight: 500;
+}

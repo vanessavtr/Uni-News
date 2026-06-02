@@ -1,0 +1,129 @@
+.container-gestao {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: #f8fafc;
+    font-family: 'Inter', sans-serif;
+}
+
+.card-gestao {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 45, 95, 0.05);
+    border: 1px solid #e2e8f0;
+    height: fit-content;
+}
+
+.header-gestao {
+    margin-bottom: 25px;
+}
+
+.titulo-grupo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.titulo-grupo h2 {
+    color: #002d5f;
+    font-size: 1.5rem;
+}
+
+.header-gestao p {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.form-adicionar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.form-adicionar input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+.form-adicionar input:focus {
+    outline: none;
+    border-color: #002d5f;
+}
+
+.btn-add {
+    background-color: #99e63e; /* Verde da sua identidade */
+    color: #002d5f;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-add:hover {
+    transform: scale(1.05);
+    background-color: #88d134;
+}
+
+.lista-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item-linha {
+    background-color: #f8fafc;
+    padding: 14px 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+}
+
+.item-linha:hover {
+    background-color: white;
+    border-color: #e2e8f0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+.item-linha span {
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.btn-delete {
+    background: none;
+    border: none;
+    color: #ef4444;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.btn-delete:hover {
+    background-color: #fee2e2;
+}
+
+.msg-vazio {
+    text-align: center;
+    color: #94a3b8;
+    font-style: italic;
+    padding: 20px;
+}

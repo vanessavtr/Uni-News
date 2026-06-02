@@ -1,0 +1,166 @@
+.criar-aviso-container {
+  padding: 60px 20px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.aviso-layout-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Gestão de Tags Lateral */
+.tags-management-section {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.tag-box {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 45, 95, 0.05);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.tag-box h3 {
+  font-size: 1.1rem;
+  color: #002d5f;
+  margin-bottom: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tag-input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tag-input-group input {
+  flex: 1;
+  padding: 12px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 0.9rem;
+}
+
+.btn-add-tag {
+  background: #99e63e;
+  color: #002d5f;
+  border: none;
+  border-radius: 10px;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-add-tag.blue { background: #002d5f; color: white; }
+.btn-add-tag:hover { transform: scale(1.05); }
+
+.tag-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.tag-item svg {
+  color: #ef4444;
+  cursor: pointer;
+  opacity: 0.6;
+}
+
+.tag-item svg:hover { opacity: 1; }
+
+/* Formulário Principal */
+.criar-aviso-box {
+  background: white;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(0, 45, 95, 0.07);
+}
+
+.form-title {
+  color: #002d5f;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  font-weight: 800;
+}
+
+.form-aviso {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.campo-aviso {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo-aviso label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #475569;
+}
+
+.campo-aviso input, .campo-aviso select, .campo-aviso textarea {
+  padding: 14px;
+  border: 2px solid #f1f5f9;
+  border-radius: 12px;
+  background: #f8fafc;
+  font-size: 1rem;
+}
+
+.campo-aviso textarea { height: 120px; resize: none; }
+
+.linha-dupla-aviso {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.botoes-container-final {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-publicar-aviso {
+  background: #002d5f;
+  color: white;
+  border: none;
+  padding: 16px 35px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-publicar-aviso:hover { background: #99e63e; color: #002d5f; }
+
+.btn-cancelar-aviso {
+  background: #f1f5f9;
+  border: none;
+  padding: 16px 30px;
+  border-radius: 12px;
+  color: #64748b;
+  cursor: pointer;
+}

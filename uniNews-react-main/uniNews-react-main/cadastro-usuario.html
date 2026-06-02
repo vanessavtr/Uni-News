@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniNews - Cadastro de Usuário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html">
+            <img style="height: 100px;" src="pictures/Identidade UniNews (3).png" alt="Logo UniNews">
+            </a>
+        </div>
+        </div>
+        <nav class="nav-links">
+            <a href="login.html">Voltar para Login</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="cadastro-box">
+            <h1>Criar Nova Conta</h1>
+            <p class="subtitle">Selecione seu perfil e preencha os dados abaixo</p>
+
+            <form class="form-cadastro">
+                <!-- Seleção de Perfil -->
+                <div class="perfil-selector">
+                    <label class="perfil-card">
+                        <input type="radio" name="perfil" value="marketing" checked>
+                        <div class="perfil-content">
+                            <span>Marketing</span>
+                        </div>
+                    </label>
+
+                    <label class="perfil-card">
+                        <input type="radio" name="perfil" value="coordenacao">
+                        <div class="perfil-content">
+                            <span>Coordenação</span>
+                        </div>
+                    </label>
+
+                    <label class="perfil-card">
+                        <input type="radio" name="perfil" value="aluno">
+                        <div class="perfil-content">
+                            <span>Aluno</span>
+                        </div>
+                    </label>
+                </div>
+
+                <!-- Campos de Dados -->
+                <div class="input-group-cadastro">
+                    <label>Nome Completo</label>
+                    <input type="text" class="input-round" placeholder="Seu nome">
+                </div>
+
+                <div class="input-group-cadastro">
+                    <label>E-mail Institucional</label>
+                    <input type="email" class="input-round" placeholder="usuario@unit.br">
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group-cadastro">
+                        <label>Senha</label>
+                        <input type="password" class="input-round" placeholder="******">
+                    </div>
+                    <div class="input-group-cadastro">
+                        <label>Confirmar Senha</label>
+                        <input type="password" class="input-round" placeholder="******">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-finalizar">Finalizar Cadastro</button>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>

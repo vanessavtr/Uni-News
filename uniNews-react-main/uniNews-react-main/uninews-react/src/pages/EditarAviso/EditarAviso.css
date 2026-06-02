@@ -1,0 +1,206 @@
+.admin-page-edit {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.admin-card-edit {
+  background: white;
+  width: 100%;
+  max-width: 850px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 45, 95, 0.08);
+  padding: 50px;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.admin-header-edit h1 {
+  color: #002d5f;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-header-edit p {
+  color: #64748b;
+  font-size: 1.05rem;
+  margin-bottom: 35px;
+}
+
+/* Seção de Seleção */
+.selection-section-edit {
+  background: #f1f5f9;
+  padding: 30px;
+  border-radius: 18px;
+  border: 2px dashed #cbd5e1;
+  margin-bottom: 40px;
+}
+
+.selection-section-edit label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #475569;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.selection-section-edit select {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1.5px solid #e2e8f0;
+  background: white;
+  font-size: 1rem;
+  color: #1e293b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.selection-section-edit select:focus {
+  outline: none;
+  border-color: #002d5f;
+  box-shadow: 0 0 0 4px rgba(0, 45, 95, 0.05);
+}
+
+/* Formulário */
+.edit-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  transition: opacity 0.4s ease;
+}
+
+.edit-form-container.is-disabled {
+  opacity: 0.3;
+  pointer-events: none;
+  filter: grayscale(1);
+}
+
+.field-group-edit {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field-group-edit label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #002d5f;
+  text-transform: uppercase;
+}
+
+.form-row-edit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.field-group-edit input, 
+.field-group-edit select, 
+.field-group-edit textarea {
+  padding: 15px 18px;
+  border: 2px solid #f1f5f9;
+  border-radius: 14px;
+  background: #f8fafc;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.field-group-edit textarea {
+  height: 180px;
+  resize: none;
+  line-height: 1.6;
+}
+
+.field-group-edit input:focus, 
+.field-group-edit textarea:focus {
+  background: white;
+  border-color: #002d5f;
+  outline: none;
+}
+
+/* Ações de Rodapé */
+.form-actions-edit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 35px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.right-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-action-save {
+  background: #002d5f;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-action-save:hover {
+  background: #99e63e;
+  color: #002d5f;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(153, 230, 62, 0.3);
+}
+
+.btn-action-cancel {
+  background: #f1f5f9;
+  color: #64748b;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-action-cancel:hover { background: #e2e8f0; color: #1e293b; }
+
+.btn-action-delete {
+  background: transparent;
+  color: #ef4444;
+  border: 2px solid #fee2e2;
+  padding: 14px 25px;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+}
+
+.btn-action-delete:hover {
+  background: #ef4444;
+  color: white;
+  border-color: #ef4444;
+}
+
+@media (max-width: 768px) {
+  .form-row-edit { grid-template-columns: 1fr; }
+  .form-actions-edit { flex-direction: column-reverse; gap: 20px; }
+  .right-actions { width: 100%; flex-direction: column; }
+  .btn-action-delete { width: 100%; justify-content: center; }
+}

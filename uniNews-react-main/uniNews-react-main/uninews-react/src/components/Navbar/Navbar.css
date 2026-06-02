@@ -1,0 +1,141 @@
+/* src/components/Navbar/Navbar.css */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8%;
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo img {
+    height: 70px;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.user-section {
+    position: relative;
+}
+
+/* Avatar Base */
+.user-avatar {
+    width: 44px; /* Aumentei levemente o círculo para 44px */
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background-color: #f1f5f9;
+    border: 1px solid #e2e8f0;
+}
+
+/* Ajuste do bonequinho (Visitante) */
+.guest-avatar {
+    padding: 4px; /* Reduzi de 8px para 4px para o boneco crescer um pouco */
+}
+
+.guest-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Avatar Logado */
+.user-avatar.logged-in {
+    background-color: #002d5f;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border: 2px solid #99e63e;
+    padding: 0;
+}
+
+.user-avatar:hover {
+    transform: scale(1.05);
+    border-color: #cbd5e1;
+}
+
+/* Dropdown */
+.profile-dropdown {
+    position: absolute;
+    top: 55px;
+    right: 0;
+    background: white;
+    min-width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 45, 95, 0.15);
+    padding: 10px 0;
+    border: 1px solid #e2e8f0;
+    z-index: 1100;
+}
+
+.dropdown-header {
+    padding: 12px 20px;
+}
+
+.dropdown-header strong {
+    display: block;
+    color: #002d5f;
+    font-size: 0.95rem;
+}
+
+.dropdown-header span {
+    color: #94a3b8;
+    font-size: 0.8rem;
+}
+
+.dropdown-item, .btn-logout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    color: #475569;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    width: 100%;
+    border: none;
+    background: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: #f8fafc;
+    color: #002d5f;
+}
+
+.btn-logout {
+    color: #ef4444;
+}
+
+.btn-logout:hover {
+    background-color: #fff1f1;
+}
+
+@keyframes fadeInScale {
+    from { opacity: 0; transform: translateY(-10px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.animar-dropdown {
+    animation: fadeInScale 0.2s ease-out;
+}

@@ -1,0 +1,202 @@
+/* src/pages/EditarPerfil/EditarPerfil.css */
+.perfil-edit-wrapper {
+  min-height: 100vh;
+  background-color: #f4f7f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.perfil-card-main {
+  background: #ffffff;
+  width: 100%;
+  max-width: 650px;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0, 45, 95, 0.1);
+  position: relative;
+}
+
+.btn-voltar-topo {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  background: none;
+  border: none;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.perfil-identidade {
+  text-align: center;
+  margin-bottom: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar-circulo-grande {
+  width: 90px;
+  height: 90px;
+  background: #002d5f;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  border: 4px solid #99e63e;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.tag-tipo-user {
+  background: #e2e8f0;
+  color: #002d5f;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.perfil-section {
+  margin-bottom: 30px;
+}
+
+.perfil-section h3 {
+  color: #002d5f;
+  font-size: 1.05rem;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 8px;
+}
+
+.campo-input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.campo-input label {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #475569;
+}
+
+.campo-input input, .campo-input select {
+  padding: 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.campo-input input:focus {
+  border-color: #99e63e;
+  outline: none;
+}
+
+.input-bloqueado {
+  background: #f8fafc !important;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.linha-inputs {
+  display: flex;
+  gap: 15px;
+}
+
+.texto-apoio {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+/* Categorias */
+.grid-categorias-interesses {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+}
+
+.btn-categoria-tag {
+  padding: 10px;
+  border: 2px solid #e2e8f0;
+  background: white;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #475569;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-categoria-tag.ativa {
+  background: #99e63e;
+  border-color: #99e63e;
+  color: #002d5f;
+}
+
+.btn-submit-perfil {
+  width: 100%;
+  background: #002d5f;
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-submit-perfil:hover {
+  background: #001a38;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 500px) {
+  .linha-inputs { flex-direction: column; }
+  .grid-categorias-interesses { grid-template-columns: 1fr 1fr; }
+}
+
+.animar-entrada {
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Adicione ou verifique esta parte no seu EditarPerfil.css */
+.campo-input select {
+    padding: 12px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: 0.3s;
+    background-color: white;
+    cursor: pointer;
+    appearance: none; /* Remove seta padrão */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23002d5f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+}

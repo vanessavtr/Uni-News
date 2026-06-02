@@ -1,0 +1,37 @@
+/* src/index.css */
+
+/* Reset Padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Variáveis de Cores Identidade UniNews */
+:root {
+    --azul-institucional: #002d5f;
+    --azul-hover: #001a38;
+    --verde-limao: #99e63e;
+    --cinza-texto: #888;
+    --cinza-claro: #e0e0e0;
+    --branco: #ffffff;
+}
+
+/* Classes Utilitárias Globais (Comuns a várias páginas) */
+.container {
+    padding: 20px 8%;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: var(--azul-institucional);
+    margin-bottom: 30px;
+    font-weight: 600;
+}

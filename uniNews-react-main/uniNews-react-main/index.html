@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniNews - Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="">
+            <img style="height: 100px;" src="pictures/Identidade UniNews (3).png" alt="Logo UniNews">
+            </a>
+        </div>
+        <nav class="nav-links">
+            <a href="todos-eventos.html">Eventos</a>
+            <a href="avisos.html">Avisos</a>
+            <div class="user-avatar">
+                <a href="login.html">
+                <img style="width: 50px;" src="pictures/Identidade UniNews (4).png" alt="">
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="carousel-container">
+    <!-- Adicione suas imagens aqui -->
+    <img style="height: 500px;" src="pictures/WhatsApp Image 2026-05-05 at 12.04.50.jpeg" class="slide active" alt="Slide 1">
+    <img style="height: 500px;"src="pictures/vaga.png" class="slide active" alt="Slide 2">
+    <img style="height: 500px;" src="pictures/Identidade UniNews (1).svg" class="slide active" alt="Slide 3">
+</div>
+
+<button class="arrow right" onclick="nextSlide()">&#10095;</button>
+
+        <!-- Seção de Eventos -->
+        <h2 class="section-title">Eventos</h2>
+        <div class="events-grid">
+            
+            <!-- Card 1 -->
+             <a href="evento.html" target="_blank" rel="noopener noreferrer">
+            <div class="card">
+                <p class="card-text">Doação de sangue na UNIT</p>
+                <div class="tags">
+                    <span class="tag saude">Saude</span>
+                    <span class="tag ti">TI</span>
+                    <span class="tag todos">Todos</span>
+                </div>
+            </div>
+            </a>
+
+            <!-- Card 2 -->
+              <a href="http://" target="_blank" rel="noopener noreferrer">
+            <div class="card">
+                <p class="card-text">WORKSHOP IA</p>
+                <div class="tags">
+                    <span class="tag ti">TI</span>
+                </div>
+            </div>
+            </a>
+
+            <!-- Card 3 -->
+             <a href="http://" target="_blank" rel="noopener noreferrer">
+            <div class="card">
+                <p class="card-text">Encontro com a renomada doutora fulana de tal.</p>
+                <div class="tags">
+                    <span class="tag saude">Saude</span>
+                    <span class="tag todos">Todos</span>
+                </div>
+            </div>
+            </a>
+
+        </div>
+    </main>
+
+</body>
+</html>
